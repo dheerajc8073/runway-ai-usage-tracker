@@ -1,0 +1,806 @@
+{
+  "base": {
+    "available": false,
+    "reason": "the demo exited before it was ready",
+    "log": "files generated\n  dist/sw.js\n============================================================\nINGEST_API_KEY is not configured. The ingest endpoint is DISABLED until a non-empty key is provided.\nSet INGEST_API_KEY environment variable to a strong secret to enable sidecar ingestion.\n============================================================\nNo DB_ENCRYPTION_KEY found. Database will store data in PLAINTEXT.\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/home/runner/work/_temp/visual-kit-cache/visual-kit/runway-ai-usage-tracker-5a7ded29/c9e5bc2cf2c0a80e.wt/scripts/demo/freeze_time.py\", line 71, in <module>\n    main(sys.argv[1:])\n  File \"/home/runner/work/_temp/visual-kit-cache/visual-kit/runway-ai-usage-tracker-5a7ded29/c9e5bc2cf2c0a80e.wt/scripts/demo/freeze_time.py\", line 67, in main\n    runpy.run_module(target, run_name=\"__main__\", alter_sys=True)\n  File \"<frozen runpy>\", line 226, in run_module\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/home/runner/work/_temp/visual-kit-cache/visual-kit/runway-ai-usage-tracker-5a7ded29/c9e5bc2cf2c0a80e.wt/scripts/demo/seed_demo.py\", line 57, in <module>\n    from app.services.window_closer import close_window, window_totals  # noqa: E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nImportError: cannot import name 'window_totals' from 'app.services.window_closer' (/home/runner/work/_temp/visual-kit-cache/visual-kit/runway-ai-usage-tracker-5a7ded29/c9e5bc2cf2c0a80e.wt/app/services/window_closer.py)\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/home/runner/work/_temp/visual-kit-cache/visual-kit/runway-ai-usage-tracker-5a7ded29/c9e5bc2cf2c0a80e.wt/scripts/demo/instance.py\", line 506, in <module>\n    main()\n  File \"/home/runner/work/_temp/visual-kit-cache/visual-kit/runway-ai-usage-tracker-5a7ded29/c9e5bc2cf2c0a80e.wt/scripts/demo/instance.py\", line 492, in main\n    demo = start_demo(keep=args.keep)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/_temp/visual-kit-cache/visual-kit/runway-ai-usage-tracker-5a7ded29/c9e5bc2cf2c0a80e.wt/scripts/demo/instance.py\", line 430, in start_demo\n    subprocess.run(\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/home/runner/work/_temp/visual-kit-cache/visual-kit/runway-ai-usage-tracker-5a7ded29/c9e5bc2cf2c0a80e.wt/.venv/bin/python', '-m', 'scripts.demo.freeze_time', 'scripts.demo.seed_demo']' returned non-zero exit status 1.\n[demo] building the SPA (webapp/dist)...\n[demo] scratch dir /tmp/runway-demo-2471v1ks\n[demo] clock fixed at 2026-10-15T10:00:00Z\n[demo] seeding demo data...\nmake[1]: *** [Makefile:43: demo] Error 1\nmake[1]: Leaving directory '/home/runner/work/_temp/visual-kit-cache/visual-kit/runway-ai-usage-tracker-5a7ded29/c9e5bc2cf2c0a80e.wt'"
+  },
+  "total": 72,
+  "changed": 0,
+  "new": 72,
+  "removed": 0,
+  "same": 0,
+  "health": {
+    "ok": true,
+    "console": 0,
+    "axe": 0,
+    "entries": []
+  },
+  "entries": [
+    {
+      "file": "dashboard-used-up.desktop.dark.png",
+      "scene": "dashboard-used-up",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 6 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "dashboard-used-up.desktop.light.png",
+      "scene": "dashboard-used-up",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 6 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "dashboard-used-up.phone.dark.png",
+      "scene": "dashboard-used-up",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 6 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "dashboard-used-up.phone.light.png",
+      "scene": "dashboard-used-up",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 6 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "dashboard.desktop.dark.png",
+      "scene": "dashboard",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 6 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "dashboard.desktop.light.png",
+      "scene": "dashboard",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 6 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "dashboard.phone.dark.png",
+      "scene": "dashboard",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 6 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "dashboard.phone.light.png",
+      "scene": "dashboard",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 6 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "fleet-safari-access-stale.desktop.dark.png",
+      "scene": "fleet-safari-access-stale",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "fleet-safari-access-stale.desktop.light.png",
+      "scene": "fleet-safari-access-stale",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "fleet-safari-access-stale.phone.dark.png",
+      "scene": "fleet-safari-access-stale",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "fleet-safari-access-stale.phone.light.png",
+      "scene": "fleet-safari-access-stale",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "fleet-safari-access.desktop.dark.png",
+      "scene": "fleet-safari-access",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "fleet-safari-access.desktop.light.png",
+      "scene": "fleet-safari-access",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "fleet-safari-access.phone.dark.png",
+      "scene": "fleet-safari-access",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "fleet-safari-access.phone.light.png",
+      "scene": "fleet-safari-access",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "fleet-unassigned-usage.desktop.dark.png",
+      "scene": "fleet-unassigned-usage",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "fleet-unassigned-usage.desktop.light.png",
+      "scene": "fleet-unassigned-usage",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "fleet-unassigned-usage.phone.dark.png",
+      "scene": "fleet-unassigned-usage",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "horizontal overflow",
+        "controls past the viewport edge: 3 (`a.flex`, `a.flex`, `a.flex`)"
+      ],
+      "gate": []
+    },
+    {
+      "file": "fleet-unassigned-usage.phone.light.png",
+      "scene": "fleet-unassigned-usage",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "horizontal overflow",
+        "controls past the viewport edge: 3 (`a.flex`, `a.flex`, `a.flex`)"
+      ],
+      "gate": []
+    },
+    {
+      "file": "fleet.desktop.dark.png",
+      "scene": "fleet",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "fleet.desktop.light.png",
+      "scene": "fleet",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "fleet.phone.dark.png",
+      "scene": "fleet",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "fleet.phone.light.png",
+      "scene": "fleet",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "history-paged.desktop.dark.png",
+      "scene": "history-paged",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 19 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "history-paged.desktop.light.png",
+      "scene": "history-paged",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 19 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "history-paged.phone.dark.png",
+      "scene": "history-paged",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 19 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "history-paged.phone.light.png",
+      "scene": "history-paged",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 19 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "history.desktop.dark.png",
+      "scene": "history",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 19 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "history.desktop.light.png",
+      "scene": "history",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 19 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "history.phone.dark.png",
+      "scene": "history",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 19 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "history.phone.light.png",
+      "scene": "history",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `label-content-name-mismatch` (serious): 19 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "insights.desktop.dark.png",
+      "scene": "insights",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "insights.desktop.light.png",
+      "scene": "insights",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "insights.phone.dark.png",
+      "scene": "insights",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "insights.phone.light.png",
+      "scene": "insights",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "provider-activity.desktop.dark.png",
+      "scene": "provider-activity",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "provider-activity.desktop.light.png",
+      "scene": "provider-activity",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "provider-activity.phone.dark.png",
+      "scene": "provider-activity",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "provider-activity.phone.light.png",
+      "scene": "provider-activity",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "provider-ollama.desktop.dark.png",
+      "scene": "provider-ollama",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "provider-ollama.desktop.light.png",
+      "scene": "provider-ollama",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "provider-ollama.phone.dark.png",
+      "scene": "provider-ollama",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "provider-ollama.phone.light.png",
+      "scene": "provider-ollama",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "provider.desktop.dark.png",
+      "scene": "provider",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "provider.desktop.light.png",
+      "scene": "provider",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "provider.phone.dark.png",
+      "scene": "provider",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "provider.phone.light.png",
+      "scene": "provider",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings-api-keys-create.desktop.dark.png",
+      "scene": "settings-api-keys-create",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings-api-keys-create.desktop.light.png",
+      "scene": "settings-api-keys-create",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings-api-keys-create.phone.dark.png",
+      "scene": "settings-api-keys-create",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings-api-keys-create.phone.light.png",
+      "scene": "settings-api-keys-create",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings-api-keys.desktop.dark.png",
+      "scene": "settings-api-keys",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings-api-keys.desktop.light.png",
+      "scene": "settings-api-keys",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings-api-keys.phone.dark.png",
+      "scene": "settings-api-keys",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings-api-keys.phone.light.png",
+      "scene": "settings-api-keys",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings-claude-account-later.desktop.dark.png",
+      "scene": "settings-claude-account-later",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings-claude-account-later.desktop.light.png",
+      "scene": "settings-claude-account-later",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings-claude-account-later.phone.dark.png",
+      "scene": "settings-claude-account-later",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings-claude-account-later.phone.light.png",
+      "scene": "settings-claude-account-later",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings-provider-account-menu.desktop.dark.png",
+      "scene": "settings-provider-account-menu",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `region` (moderate): 1 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "settings-provider-account-menu.desktop.light.png",
+      "scene": "settings-provider-account-menu",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `region` (moderate): 1 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "settings-provider-account-menu.phone.dark.png",
+      "scene": "settings-provider-account-menu",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `region` (moderate): 1 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "settings-provider-account-menu.phone.light.png",
+      "scene": "settings-provider-account-menu",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "axe `region` (moderate): 1 nodes"
+      ],
+      "gate": []
+    },
+    {
+      "file": "settings-system-load-error.desktop.dark.png",
+      "scene": "settings-system-load-error",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`",
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`",
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`",
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`"
+      ],
+      "gate": []
+    },
+    {
+      "file": "settings-system-load-error.desktop.light.png",
+      "scene": "settings-system-load-error",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`",
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`",
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`",
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`"
+      ],
+      "gate": []
+    },
+    {
+      "file": "settings-system-load-error.phone.dark.png",
+      "scene": "settings-system-load-error",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`",
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`",
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`",
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`"
+      ],
+      "gate": []
+    },
+    {
+      "file": "settings-system-load-error.phone.light.png",
+      "scene": "settings-system-load-error",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`",
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`",
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`",
+        "console error: `Failed to load resource: the server responded with a status of 500 (Internal Server Error)`"
+      ],
+      "gate": []
+    },
+    {
+      "file": "settings.desktop.dark.png",
+      "scene": "settings",
+      "vp": "desktop",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings.desktop.light.png",
+      "scene": "settings",
+      "vp": "desktop",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings.phone.dark.png",
+      "scene": "settings",
+      "vp": "phone",
+      "scheme": "dark",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    },
+    {
+      "file": "settings.phone.light.png",
+      "scene": "settings",
+      "vp": "phone",
+      "scheme": "light",
+      "result": "new",
+      "pixels": 0,
+      "health": [],
+      "gate": []
+    }
+  ]
+}
